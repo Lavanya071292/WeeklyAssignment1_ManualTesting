@@ -1,0 +1,184 @@
+Explain about Principles of Testing
+
+Testing shows the presence of defects, not their absence: 
+  Testing can find defects, but it can never prove that there are no defects left. 
+  The goal is to reduce the number of defects, not to achieve complete bug-free software.
+Exhaustive testing is impossible: 
+  It's not feasible to test every possible input and combination of conditions for even simple software. 
+  Testers must use risk analysis and prioritize efforts to focus on the most critical areas.
+Early testing saves time and money: 
+  Finding and fixing defects early in the development lifecycle is significantly cheaper and faster than finding them later. 
+  Static and dynamic testing should start as early as possible.
+Defects cluster together: 
+  Most defects are often found in a small number of modules within the software. 
+  This principle, also known as the 80/20 rule, suggests focusing testing efforts on those high-risk areas.
+The pesticide paradox: 
+  If you keep running the same set of tests, they will eventually become ineffective at finding new defects. 
+  To overcome this, tests need to be updated and new, different tests must be created regularly.
+Testing is context-dependent: 
+  The right testing strategy depends on the context of the software being tested. 
+  For example, the testing required for an e-commerce site will differ from the testing for a simple mobile game.
+The absence-of-errors fallacy: 
+  Finding and fixing many defects does not guarantee that the software is useful. 
+  If the system built was the wrong one and doesn't meet the user's needs, then finding no defects in it is irrelevant.
+
+2. Explain about different Software Development Models
+
+Software development models provide a framework for managing the software development lifecycle, with common 
+examples including the sequential Waterfall model and the iterative/incremental Agile models like Scrum and Kanban.
+
+Requirements: 
+• Gathering the requirements from customer
+• Preparing list of questions / clarifications
+• Send the clarifications to the customer through Business Analyst and get it clarified
+• Freezing the requirement (Last version of BRD)
+Design:
+• Dev Architect designs the High Level Design document
+• Dev Software Engineer designs the Low Level Design document
+• Test Engineer designs the Test cases
+Coding:
+• Software development process starts here in this stage
+• Dev team starts to write code.
+• Developer sends the code for review.
+• Dev changes the code based on review comments.
+• Dev integrates all the modules and gives the complete software for testing.
+Testing:
+• Testing team starts different types of testing
+• Performs Smoke Test once the fresh build received from Dev team
+• Once the smoke test is pass, the team will continue with full functional testing.
+• Tester starts to find defects and post the defects in defect tracking tool or defect tracker sheet 
+(Excel)
+• Dev team fixes the defect and send it back to Testing team for Re-Test & Regression Test.
+• Testing team prepares a Test Report after Successful Test Execution and sends the report to all stack holders.
+Deployment:
+• Dev pushes the complete code to remote repository like Github or some other version control system.
+• Here the complete software is given to the user (public). It is formally called as Software is on Live.
+Maintenance:
+• In this stage, the user or customer may ask for some small changes in the software.
+• The dev team implements the changes and again push the code to repository.
+• The changes happening in this stage is after the full release of the software product.
+
+Agile Model: (Iterative and Incremental model)
+The agile model is an iterative and incremental approach to project management and software development that prioritizes flexibility, 
+customer collaboration, and quick delivery.
+It breaks projects into small, manageable cycles or "sprints," where a small piece of functional software is developed, tested, 
+and deployed for feedback before the next iteration begins.
+
+Agile (Common Term):
+• Scrum 
+• Kanban
+Scrum:
+A popular framework that uses fixed-length iterations (sprints) with specific roles (Product 
+Owner, Scrum Master, Development Team) and events (daily scrums, sprint planning) .
+Sprint: It can be 2 weeks or 3 weeks duration.
+Product Owner: He is the one who communicates with the customer, he has the complete product knowledge.
+Scrum Master: He planning the sprint, resolves the issues in the team, organising the team etc.,
+daily scrums: It happens on daily basis for short period like 15-20 mins duration. It is a stand up meeting.
+In this meeting the person will discuss about the task, blocker issues in the task. 
+What they did yesterday?, what they are planning to do today? Everything will be discussed.
+MOM (Minutes of meeting) will be taken for this meeting for reference purpose.
+MOM is a document which contains the discussion and action items gathered from the meeting.
+Kanban: 
+Kanban Board:
+Card:
+Todo -> Inprogress -> Done 
+Backlog -> Todo -> Dev in progress -> Dev done-> Test in progress-> Test done -> Completed Deployement
+Dev:
+Backlog: Tasks awaiting assignment.
+•To do: Tasks ready to be picked up.
+•In Progress: Tasks actively being worked on.
+•Code Review: Tasks under review by peers.
+•Done: Completed tasks.
+
+3. Different Testing Levels
+
+Testing Levels:
+1. Unit testing
+What it is: The testing of individual components or units of code to ensure they function correctly in isolation. 
+Who does it: Developers. 
+Goal: To catch bugs early at the smallest level before components are integrated with the rest of the system.
+2. Integration testing
+What it is: The process of testing how different modules or components work together after they have been unit tested. 
+Who does it: Testers. 
+Goal: To verify that data flows correctly between modules and that their interaction is seamless. 
+3. System testing
+What it is: Testing the entire, fully integrated application as a whole.
+Who does it: Testers.
+Goal: To verify that the complete system meets the specified requirements. 
+4. Acceptance testing
+What it is: The final stage of testing to ensure the system meets the business requirements and user needs. 
+Who does it: End-users or clients. 
+Goal: To validate that the software is ready for deployment and use in the real world.
+
+4. Explain in detail about Software Requirements
+
+• A condition or capability needed by a user to solve a problem or achieve an objective
+• A condition or capability that must be met or possessed by a system or system component to satisfy a contract, 
+standard, specification or other formally imposed documents
+• A documented representation of a condition or capability, as in 1 and 2.
+
+Software Requirements are mainly classified into three types:
+• Functional requirements
+• Non-functional requirements
+• Domain requirements
+
+Functional Requirements:
+Examples: (Answers to What)
+User Authentication: The system must allow users to log in using a username and password.
+Search Functionality: The software should enable users to search for products by name or category.
+Report Generation: The system should be able to generate sales reports for a specified date range.
+Explanation: Functional requirements specify the actions that the software needs to perform. 
+
+Non-functional Requirements:
+Non-functional requirements describe how the software performs a task rather than what it should do.
+Examples: (Answers to How)
+Performance: The system should process 1,000 transactions per second.
+Usability: The software should be easy to use and have a user-friendly interface.
+Reliability: The system must have 99.9% uptime.
+Security: Data must be encrypted during transmission and storage.
+Explanation: Non-functional requirements are about the system’s behavior, quality, and constraints. 
+
+Domain Requirements:
+Definition: Domain requirements are specific to the domain or industry in which the software operates. 
+Examples:
+Healthcare: The software must comply with HIPAA regulations for handling patient data.
+Finance: The system should adhere to GAAP standards for financial reporting.
+E-commerce: The software should support various payment gateways like PayPal, Stripe, and credit cards.
+Explanation: Domain requirements reflect the unique needs and constraints of a particular industry.
+
+5. Explain with examples about Equivalence Partitioning and Boundary Value Analysis
+
+Equivalence Paritioning:
+Divide the input domain: Identify the different sets of inputs based on the software's
+requirements. These sets are divided into partitions of equivalent data, which are often categorized as either valid or invalid.
+•Create test cases: Choose one representative value from each of these partitions to create a single test case. 
+For example, if a system accepts numbers between 1 and 100, the partitions might be:
+•Valid: 1-100
+•Invalid: 0 or less
+•Invalid: Greater than 100
+
+Boundary Value Analysis:
+Boundary value analysis is a software testing technique that focuses on testing the limits of input
+ranges, such as the minimum and maximum values, because errors are often found at these boundaries.
+Working:
+Identify boundaries: For a given input range (e.g., age from 18 to 60), the minimum is 18 and the
+maximum is 60.
+•Test values: Create test cases using values around the boundaries:
+•Minimum boundary: Test the minimum value itself, one value below it, and one value above it
+(e.g., 17, 18, 19).
+•Maximum boundary: Test the maximum value itself, one value below it, and one value above it
+(e.g., 59, 60, 61).
+•Test valid and invalid inputs: Ensure the software handles both valid boundary conditions (like 18 and 60) 
+and invalid boundary conditions (like 17 and 61) correctly.
+•Focus on edge cases: By testing these extreme values, you can uncover errors that result from offby-one mistakes, 
+such as using ">" instead of "≥" in a conditional statement.
+Example:
+For an application that requires a password between 7 and 15 characters:
+• Valid values: Test with 7, 8, 14, and 15 characters.
+• Invalid values: Test with 6 characters and 16 characters to ensure the system rejects them
+
+
+
+
+
+
